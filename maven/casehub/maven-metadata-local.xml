@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+  <plugins>
+    <plugin>
+      <name>CaseHub Platform :: GraphQL Spring Generator</name>
+      <prefix>graphql-spring-gen</prefix>
+      <artifactId>casehub-platform-graphql-spring-generator</artifactId>
+    </plugin>
+  </plugins>
+</metadata>
